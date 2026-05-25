@@ -1,0 +1,793 @@
+{
+  "1": {
+    "name": "Смычковые",
+    "0": {
+      "name": "Скрипка струна 1",
+      "header": "X:1",
+      "title": "Violin string 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:G",
+      "midi": 40,
+      "note": "E'4"
+    },
+    "1": {
+      "name": "Скрипка струна 3",
+      "header": "X:1",
+      "title": "Violin string 3",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:G",
+      "midi": 40,
+      "note": "D4"
+    },
+    "2": {
+      "name": "Альт струна 1",
+      "header": "X:1",
+      "title": "Viola string 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 41,
+      "note": "A4"
+    },
+    "3": {
+      "name": "Альт струна 3",
+      "header": "X:1",
+      "title": "Viola string 3",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 41,
+      "note": "G3"
+    },
+    "4": {
+      "name": "Виолончель струна 1",
+      "header": "X:1",
+      "title": "Cello string 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 42,
+      "note": "A3"
+    },
+    "5": {
+      "name": "Виолончель струна 3",
+      "header": "X:1",
+      "title": "Cello string 3",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 42,
+      "note": "G2"
+    },
+    "6": {
+      "name": "Контрабас струна 1",
+      "header": "X:1",
+      "title": "Contrabass string 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 43,
+      "note": "G2"
+    },
+    "7": {
+      "name": "Контрабас струна 3",
+      "header": "X:1",
+      "title": "Contrabass string 3",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 43,
+      "note": "A1"
+    },
+    "8": {
+      "name": "Виола да гамба струна 1",
+      "header": "X:1",
+      "title": "Viol string 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:G",
+      "midi": 41,
+      "note": "D'4"
+    },
+    "9": {
+      "name": "Виола да гамба струна 6",
+      "header": "X:1",
+      "title": "Viol string 6",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:G",
+      "midi": 41,
+      "note": "D3"
+    }
+  },
+  "2": {
+    "name": "Щипковые",
+    "0": {
+      "name": "Гитара струна 1",
+      "header": "X:1",
+      "title": "Guitar string 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:E",
+      "midi": 25,
+      "note": "E'4"
+    },
+    "1": {
+      "name": "Арфа струна 12",
+      "header": "X:1",
+      "title": "Harp string 12",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 46,
+      "note": "A4"
+    },
+    "2": {
+      "name": "Арфа струна 29",
+      "header": "X:1",
+      "title": "Harp string 29",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 46,
+      "note": "D3"
+    },
+    "3": {
+      "name": "Арфа струна 46",
+      "header": "X:1",
+      "title": "Harp string 46",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 46,
+      "note": "G1"
+    },
+    "4": {
+      "name": "Мандолина струна 8",
+      "header": "X:1",
+      "title": "Mandolin string 8",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:G",
+      "midi": 25,
+      "note": "E'4"
+    },
+    "5": {
+      "name": "Клавесин клавиша 10",
+      "header": "X:1",
+      "title": "Harpsichord key 10",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 6,
+      "note": "B3"
+    },
+    "6": {
+      "name": "Клавесин клавиша 27",
+      "header": "X:1",
+      "title": "Harpsichord key 27",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 6,
+      "note": "D4"
+    },
+    "7": {
+      "name": "Клавесин клавиша 43",
+      "header": "X:1",
+      "title": "Harpsichord key 43",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 6,
+      "note": "E5"
+    },
+    "8": {
+      "name": "Домра струна 4",
+      "header": "X:1",
+      "title": "Domra string 4",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:G",
+      "midi": 25,
+      "note": "E4"
+    },
+    "9": {
+      "name": "Лютня струна 13",
+      "header": "X:1",
+      "title": "Lute string 13",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:G",
+      "midi": 24,
+      "note": "G2"
+    }
+  },
+  "3": {
+    "name": "Трением",
+    "0": {
+      "name": "Глассхарпа бокал 1",
+      "header": "X:1",
+      "title": "Glass harp bowl 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "C4"
+    },
+    "1": {
+      "name": "Глассхарпа бокал 7",
+      "header": "X:1",
+      "title": "Glass harp bowl 7",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "G4"
+    },
+    "2": {
+      "name": "Глассхарпа бокал 13",
+      "header": "X:1",
+      "title": "Glass harp bowl 13",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "E5"
+    },
+    "3": {
+      "name": "Глассхарпа бокал 19",
+      "header": "X:1",
+      "title": "Glass harp bowl 19",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "B5"
+    },
+    "4": {
+      "name": "Глассхарпа бокал 25",
+      "header": "X:1",
+      "title": "Glass harp bowl 25",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "G6"
+    },
+    "5": {
+      "name": "Глассхарпа бокал 31",
+      "header": "X:1",
+      "title": "Glass harp bowl 31",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "D7"
+    },
+    "6": {
+      "name": "Глассхарпа бокал 37",
+      "header": "X:1",
+      "title": "Glass harp bowl 37",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "A7"
+    },
+    "7": {
+      "name": "Глассхарпа бокал 43",
+      "header": "X:1",
+      "title": "Glass harp bowl 43",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "F8"
+    },
+    "8": {
+      "name": "Глассхарпа бокал 49",
+      "header": "X:1",
+      "title": "Glass harp bowl 49",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 98,
+      "note": "C9"
+    },
+    "9": {
+      "name": "Музыкальная пила полотно 1",
+      "header": "X:1",
+      "title": "Musical saw",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 75,
+      "note": "A4"
+    }
+  },
+  "4": {
+    "name": "Ударные",
+    "0": {
+      "name": "Барабаны мембрана 1",
+      "header": "X:1",
+      "title": "Drum membrane 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 118,
+      "note": "C2"
+    },
+    "1": {
+      "name": "Ксилофон пластина 13",
+      "header": "X:1",
+      "title": "Xylophone plate 13",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 13,
+      "note": "A4"
+    },
+    "2": {
+      "name": "Ксилофон пластина 28",
+      "header": "X:1",
+      "title": "Xylophone plate 28",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 13,
+      "note": "F5"
+    },
+    "3": {
+      "name": "Ксилофон пластина 42",
+      "header": "X:1",
+      "title": "Xylophone plate 42",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 13,
+      "note": "D6"
+    },
+    "4": {
+      "name": "Маримба пластина 12",
+      "header": "X:1",
+      "title": "Marimba plate 12",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 12,
+      "note": "G3"
+    },
+    "5": {
+      "name": "Маримба пластина 27",
+      "header": "X:1",
+      "title": "Marimba plate 27",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 12,
+      "note": "E4"
+    },
+    "6": {
+      "name": "Маримба пластина 41",
+      "header": "X:1",
+      "title": "Marimba plate 41",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 12,
+      "note": "C5"
+    },
+    "7": {
+      "name": "Маримба пластина 56",
+      "header": "X:1",
+      "title": "Marimba plate 56",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 12,
+      "note": "A5"
+    },
+    "8": {
+      "name": "Колокола трубка 5",
+      "header": "X:1",
+      "title": "Tubular bells tube 5",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 14,
+      "note": "E5"
+    },
+    "9": {
+      "name": "Колокола трубка 18",
+      "header": "X:1",
+      "title": "Tubular bells tube 18",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 14,
+      "note": "C6"
+    }
+  },
+  "5": {
+    "name": "Духовые",
+    "0": {
+      "name": "Флейта отверстие 1",
+      "header": "X:1",
+      "title": "Flute hole 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 73,
+      "note": "C4"
+    },
+    "1": {
+      "name": "Орган труба 24",
+      "header": "X:1",
+      "title": "Organ pipe 24",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "G2"
+    },
+    "2": {
+      "name": "Орган труба 90",
+      "header": "X:1",
+      "title": "Organ pipe 90",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "D3"
+    },
+    "3": {
+      "name": "Орган труба 156",
+      "header": "X:1",
+      "title": "Organ pipe 156",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "A3"
+    },
+    "4": {
+      "name": "Орган труба 222",
+      "header": "X:1",
+      "title": "Organ pipe 222",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "E4"
+    },
+    "5": {
+      "name": "Терменвокс зона 1",
+      "header": "X:1",
+      "title": "Theremin zone 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 91,
+      "note": "A4"
+    },
+    "6": {
+      "name": "Орган труба 354",
+      "header": "X:1",
+      "title": "Organ pipe 354",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "F5"
+    },
+    "7": {
+      "name": "Орган труба 420",
+      "header": "X:1",
+      "title": "Organ pipe 420",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "C6"
+    },
+    "8": {
+      "name": "Орган труба 486",
+      "header": "X:1",
+      "title": "Organ pipe 486",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "G6"
+    },
+    "9": {
+      "name": "Волынка трубка 4",
+      "header": "X:1",
+      "title": "Bagpipe pipe 4",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:D",
+      "midi": 109,
+      "note": "A4"
+    }
+  },
+  "6": {
+    "name": "Клавишные",
+    "0": {
+      "name": "Фортепиано струна 1",
+      "header": "X:1",
+      "title": "Piano string 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 0,
+      "note": "A,,4"
+    },
+    "1": {
+      "name": "Фортепиано струна 93",
+      "header": "X:1",
+      "title": "Piano string 93",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 0,
+      "note": "C3"
+    },
+    "2": {
+      "name": "Фортепиано струна 185",
+      "header": "X:1",
+      "title": "Piano string 185",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 0,
+      "note": "D5"
+    },
+    "3": {
+      "name": "Орган клавиша 47",
+      "header": "X:1",
+      "title": "Organ key 47",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 19,
+      "note": "G4"
+    },
+    "4": {
+      "name": "Клавесин струна 29",
+      "header": "X:1",
+      "title": "Harpsichord string 29",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 6,
+      "note": "E4"
+    },
+    "5": {
+      "name": "Синтезатор клавиша 52",
+      "header": "X:1",
+      "title": "Synth key 52",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 81,
+      "note": "C5"
+    },
+    "6": {
+      "name": "Аккордеон кнопка 92",
+      "header": "X:1",
+      "title": "Accordion button 92",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 21,
+      "note": "A3"
+    },
+    "7": {
+      "name": "Аккордеон кнопка 184",
+      "header": "X:1",
+      "title": "Accordion button 184",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 21,
+      "note": "F4"
+    },
+    "8": {
+      "name": "Баян кнопка 85",
+      "header": "X:1",
+      "title": "Bayan button 85",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 21,
+      "note": "D4"
+    },
+    "9": {
+      "name": "Баян кнопка 172",
+      "header": "X:1",
+      "title": "Bayan button 172",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 21,
+      "note": "B4"
+    }
+  },
+  "7": {
+    "name": "Электронные",
+    "0": {
+      "name": "Синтезатор клавиша 1",
+      "header": "X:1",
+      "title": "Synth key 1",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 81,
+      "note": "C2"
+    },
+    "1": {
+      "name": "Синтезатор клавиша 20",
+      "header": "X:1",
+      "title": "Synth key 20",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 81,
+      "note": "E3"
+    },
+    "2": {
+      "name": "Синтезатор клавиша 38",
+      "header": "X:1",
+      "title": "Synth key 38",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 81,
+      "note": "D4"
+    },
+    "3": {
+      "name": "Синтезатор клавиша 57",
+      "header": "X:1",
+      "title": "Synth key 57",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 81,
+      "note": "C5"
+    },
+    "4": {
+      "name": "Синтезатор клавиша 75",
+      "header": "X:1",
+      "title": "Synth key 75",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 81,
+      "note": "A5"
+    },
+    "5": {
+      "name": "Синтезатор клавиша 94",
+      "header": "X:1",
+      "title": "Synth key 94",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 81,
+      "note": "C6"
+    },
+    "6": {
+      "name": "Драм-машина пэд 23",
+      "header": "X:1",
+      "title": "Drum machine pad 23",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 118,
+      "note": "G2"
+    },
+    "7": {
+      "name": "Драм-машина пэд 42",
+      "header": "X:1",
+      "title": "Drum machine pad 42",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 118,
+      "note": "D3"
+    },
+    "8": {
+      "name": "Драм-машина пэд 61",
+      "header": "X:1",
+      "title": "Drum machine pad 61",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 118,
+      "note": "B3"
+    },
+    "9": {
+      "name": "Сэмплер пэд 16",
+      "header": "X:1",
+      "title": "Sampler pad 16",
+      "meter": "M:4/4",
+      "length": "L:1/4",
+      "tempo": "Q:1/4=120",
+      "key": "K:C",
+      "midi": 55,
+      "note": "E4"
+    }
+  }
+}

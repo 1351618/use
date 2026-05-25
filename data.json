@@ -1,0 +1,104 @@
+[
+  {
+    "unicode": "U+0030",
+    "char": "0",
+    "name": {
+      "ru": "ноль",
+      "en": "zero",
+      "el": "μηδέν"
+    },
+    "melody": ["", "", "", "", "", "", ""],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0031",
+    "char": "1",
+    "name": "один",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0032",
+    "char": "2",
+    "name": "два",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0033",
+    "char": "3",
+    "name": "три",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0034",
+    "char": "4",
+    "name": "четыре",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0035",
+    "char": "5",
+    "name": "пять",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0036",
+    "char": "6",
+    "name": "шесть",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0037",
+    "char": "7",
+    "name": "семь",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0038",
+    "char": "8",
+    "name": "восемь",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  },
+  {
+    "unicode": "U+0039",
+    "char": "9",
+    "name": "девять",
+    "sound": "",
+    "melody": "",
+    "vibration": [],
+    "image": "",
+    "background": ""
+  }
+]
