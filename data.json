@@ -7,98 +7,116 @@
       "en": "zero",
       "el": "μηδέν"
     },
-    "melody": ["", "", "", "", "", "", ""],
-    "image": "",
-    "background": ""
+    "image": "images/0.jpg",
+    "background": "",
+    "image_name": "яма"
   },
   {
     "unicode": "U+0031",
     "char": "1",
-    "name": "один",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "один",
+      "en": "one",
+      "el": "ένα"
+    },
+    "image": "images/1.jpg",
+    "background": "",
+    "image_name": "уж"
   },
   {
     "unicode": "U+0032",
     "char": "2",
-    "name": "два",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "два",
+      "en": "two",
+      "el": "δύο"
+    },
+    "image": "images/2.jpg",
+    "background": "",
+    "image_name": "йод"
   },
   {
     "unicode": "U+0033",
     "char": "3",
-    "name": "три",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "три",
+      "en": "three",
+      "el": "τρία"
+    },
+    "image": "images/3.jpg",
+    "background": "",
+    "image_name": "ухо"
   },
   {
     "unicode": "U+0034",
     "char": "4",
-    "name": "четыре",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "четыре",
+      "en": "four",
+      "el": "τέσσερα"
+    },
+    "image": "images/4.jpg",
+    "background": "",
+    "image_name": "щи"
   },
   {
     "unicode": "U+0035",
     "char": "5",
-    "name": "пять",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "пять",
+      "en": "five",
+      "el": "πέντε"
+    },
+    "image": "images/5.jpg",
+    "background": "",
+    "image_name": "буй"
   },
   {
     "unicode": "U+0036",
     "char": "6",
-    "name": "шесть",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "шесть",
+      "en": "six",
+      "el": "έξι"
+    },
+    "image": "images/6.jpg",
+    "background": "",
+    "image_name": "улий"
   },
   {
     "unicode": "U+0037",
     "char": "7",
-    "name": "семь",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "семь",
+      "en": "seven",
+      "el": "επτά"
+    },
+    "image": "images/7.jpg",
+    "background": "",
+    "image_name": "ус"
   },
   {
     "unicode": "U+0038",
     "char": "8",
-    "name": "восемь",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "восемь",
+      "en": "eight",
+      "el": "οκτώ"
+    },
+    "image": "images/8.jpg",
+    "background": "",
+    "image_name": "вий"
   },
   {
     "unicode": "U+0039",
     "char": "9",
-    "name": "девять",
-    "sound": "",
-    "melody": "",
-    "vibration": [],
-    "image": "",
-    "background": ""
+    "name": {
+      "ru": "девять",
+      "en": "nine",
+      "el": "εννέα"
+    },
+    "image": "images/9.jpg",
+    "background": "",
+    "image_name": "рой"
   }
 ]

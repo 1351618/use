@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
@@ -12,10 +12,40 @@
   </head>
   <body>
     <header class="header"></header>
-    <main class="main">
-     
-    </main>
+    <div id="main">
+      <div id="menu" style="display: block">
+        <div class="settings-block">
+          <div class="setting-item">
+            <label for="speed">Скорость</label>
+            <input type="range" id="speed" min="0" max="100" />
+          </div>
+          <div class="setting-item">
+            <span>Языки</span>
+            <div class="language-checkboxes">
+              <label
+                ><input type="checkbox" class="lang-checkbox" /> Русский</label
+              >
+              <label
+                ><input type="checkbox" class="lang-checkbox" />
+                Английский</label
+              >
+              <label
+                ><input type="checkbox" class="lang-checkbox" /> Немецкий</label
+              >
+            </div>
+          </div>
+        </div>
+        <div class="buttons-block">
+          <button id="btn1">Кнопка</button>
+        </div>
+      </div>
+      <div id="load-info" style="display: none">
+        <div id="loading">loading</div>
+        <div id="session">session</div>
+      </div>
+    </div>
     <footer class="footer"></footer>
-    <script src="./index.js" type="module"></script>
+    <script src="https://gleitz.github.io/soundfont-player/dist/soundfont-player.min.js"></script>
+    <script src="./index.js"></script>
   </body>
 </html>
