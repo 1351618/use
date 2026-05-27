@@ -16,27 +16,33 @@
       <div id="menu" style="display: block">
         <div class="settings-block">
           <div class="setting-item">
-            <label for="speed">Скорость</label>
-            <input type="range" id="speed" min="0" max="100" />
+            <label for="speed">Скорость: <span id="speed-val">1.0</span></label>
+            <input
+              type="range"
+              id="speed"
+              min="1.0"
+              max="4.0"
+              step="0.1"
+              value="1.0"
+            />
+          </div>
+
+          <div class="setting-item">
+            <span>Родной язык</span>
+            <select id="lang-native" class="lang-select"></select>
           </div>
           <div class="setting-item">
-            <span>Языки</span>
-            <div class="language-checkboxes">
-              <label
-                ><input type="checkbox" class="lang-checkbox" /> Русский</label
-              >
-              <label
-                ><input type="checkbox" class="lang-checkbox" />
-                Английский</label
-              >
-              <label
-                ><input type="checkbox" class="lang-checkbox" /> Немецкий</label
-              >
-            </div>
+            <span>Доп. язык 1</span>
+            <select id="lang-extra1" class="lang-select"></select>
+          </div>
+          <div class="setting-item">
+            <span>Доп. язык 2</span>
+            <select id="lang-extra2" class="lang-select"></select>
           </div>
         </div>
+
         <div class="buttons-block">
-          <button id="btn1">Кнопка</button>
+          <button id="btn1">Запустить</button>
         </div>
       </div>
       <div id="load-info" style="display: none">
@@ -45,7 +51,9 @@
       </div>
     </div>
     <footer class="footer"></footer>
-    <script src="https://gleitz.github.io/soundfont-player/dist/soundfont-player.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/soundtouch-js@0.1.0/dist/soundtouch.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
     <script src="./index.js"></script>
   </body>
 </html>
